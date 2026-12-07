@@ -1,66 +1,38 @@
-<div>
-<img align="center" src="https://i.imgur.com/4ASafy0.png">
-</div>
+# Yashraj Jadhav
 
-<h2 align="center">
-  <a href="#">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hey+there!...;Great+to+have+you+here!&center=false&size=20">
-  </a>
-</h2>
+<sub>iOS Engineer · India</sub>
 
+---
 
-<!-- Title -->
-# Welcome to Yashraj Jadhav's profile <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+Hey there 👋
 
-## <👨‍💻 About Me>   <img align="center" width=100px src="https://media.giphy.com/media/YMXLTqI8MWFoEK5vwn/giphy.gif">   
+I'm an iOS Engineer who enjoys building clean, fast apps with Swift and SwiftUI.
+After some time away, I'm getting back into open source, currently contributing to
+[OneBusAway iOS](https://github.com/OneBusAway/onebusaway-ios).
 
+&nbsp;
 
+**Right now**
 
-Welcome to my GitHub! I am Yashraj Jadhav.  I am currently in my pre-final year pursuing bachelors in computer Science. I am a rookie open-source enthusiast looking to contribute value to projects around the world Experienced learning by doing first-hand.  
+- [x] Building iOS apps with Swift, SwiftUI and UIKit
+- [x] Contributing to OneBusAway iOS
+- [ ] More open-source iOS projects
+- [ ] Open to remote iOS roles
 
-<!-- Here are some ideas to get you started: -->
+&nbsp;
 
-<!-- - 🔭 I’m currently learning and Building projects on iOS -->
-- 🎯 I'm focusing on learning iOS development with SwiftUI and developing an interest in DevOps
-- 🤝🏻 I'm looking forward to collaborating on native iOS development opportunities or any open-source projects that could use some help!
-<!-- - 🤔 I’m looking for help with ... -->
-<!-- - 💬 Ask me about ... -->
-<!-- - ⚡ Fun fact: ... -->
+**Toolbox**
 
-<br>
+Swift · SwiftUI · UIKit · Xcode · Git
 
-<!-- Socials -->
-<h1 align = "center">
-  
-  <a href="https://twitter.com/Yashrajj_" target="_blank"><img alt="Twitter" title="Twitter" src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
-</a> <a href="https://www.linkedin.com/in/yashrajjadhav80" target="_blank"><img alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/>
+<sub>Also comfortable with C++ · Java · Python</sub>
 
-</h1>
+&nbsp;
 
-## < 🛠️ Developer Arsenal >
-<h1 align = "center">
+**Say hi**
 
-![C](https://img.shields.io/badge/-C-blue?style=for-the-badge&logo=&logoColor=white)
-![C++](https://img.shields.io/badge/-c++-teal?style=for-the-badge&logo=c++&logoColor=blue)
-![Java](https://img.shields.io/badge/-java-red?style=for-the-badge&logo=java&logoColor=red)
-![Python](https://img.shields.io/badge/-python-yellow?style=for-the-badge&logo=python&logoColor=informational)
-![Swift](https://img.shields.io/badge/-swift-orange?style=for-the-badge&logo=swift&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/-swiftui-navy?style=for-the-badge&logo=swiftui&logoColor=blue)
-![Xcode](https://img.shields.io/badge/-xcode-blue?style=for-the-badge&logo=xcode&logoColor=white)
-![Git](https://img.shields.io/badge/-git-F1502F?style=for-the-badge&logo=git&logoColor=white)
-  
-</h1>
+[LinkedIn](https://www.linkedin.com/in/yashrajjadhav80) · [X / Twitter](https://twitter.com/Yashrajj_)
 
-<br>
+---
 
-## < 📉 Stats >
-
-<h1 align = "center">
- 
-<!-- Credits: https://github.com/anuraghazra/github-readme-stats -->
-[![Yashraj's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=Yashraj49&show_icons=true&theme=tokyonight&count_private=true&show_icons=true)](https://github.com/Yashraj49/github-readme-stats)
-
-	
-</h1>
-
-[![ Yashraj's github activity graph ](https://github-readme-activity-graph.vercel.app/graph?username=Yashraj49&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<sub>📝 Always a work in progress.</sub>
