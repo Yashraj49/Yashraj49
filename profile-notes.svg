@@ -56,7 +56,7 @@
   <text x="208" y="204" font-size="13" text-anchor="end" class="mu">3</text>
   <use href="#folder" x="23" y="227" class="fo"/>
   <text x="52" y="240" font-size="14" class="tx">iOS Projects</text>
-  <text x="208" y="240" font-size="13" text-anchor="end" class="mu">0</text>
+  <text x="208" y="240" font-size="13" text-anchor="end" class="mu">3</text>
   <text x="22" y="284" font-size="12" font-weight="600" class="mu">Tags</text>
 
   <!-- ===== note list ===== -->
