@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" role="img" aria-labelledby="t d">
   <title id="t">Yashraj Jadhav — profile note</title>
-  <desc id="d">A note styled like the Apple Notes app introducing Yashraj Jadhav, with an About Me section and a Developer Arsenal checklist: Swift, SwiftUI, Xcode, Git, C, C++, Java, Python.</desc>
+  <desc id="d">A note styled like the Apple Notes app: Yashraj Jadhav, iOS Engineer building native apps with Swift, SwiftUI and UIKit. Developer Arsenal: Swift, SwiftUI, UIKit, Combine, Swift Concurrency, Core Data, Xcode, Git. Twitter @Yashrajj_, LinkedIn yashrajjadhav80.</desc>
   <style>
     :root { --win:#FFFFFF; --side:#F4F4F2; --line:#E3E3E0; --text:#1D1D1F; --muted:#8E8E93; --sel:#FAD54A; --selText:#1D1D1F; --accent:#E3A600; --search:#E7E7E4; }
     @media (prefers-color-scheme: dark) {
@@ -19,9 +19,9 @@
   </style>
 
   <!-- window -->
-  <rect x="0.5" y="0.5" width="899" height="539" rx="14" class="win line" stroke-width="1"/>
-  <path d="M14 0.5 H240 V539.5 H14 A13.5 13.5 0 0 1 0.5 526 V14 A13.5 13.5 0 0 1 14 0.5 Z" class="side"/>
-  <line x1="240" y1="0" x2="240" y2="540" class="line" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="589" rx="14" class="win line" stroke-width="1"/>
+  <path d="M14 0.5 H240 V589.5 H14 A13.5 13.5 0 0 1 0.5 576 V14 A13.5 13.5 0 0 1 14 0.5 Z" class="side"/>
+  <line x1="240" y1="0" x2="240" y2="590" class="line" stroke-width="1"/>
 
   <!-- traffic lights -->
   <circle cx="22" cy="24" r="6.5" fill="#FF5F57"/>
@@ -39,7 +39,7 @@
   <text x="22" y="158" font-size="12" class="selTx" opacity="0.75">Great to have you here!</text>
 
   <text x="22" y="198" font-size="14" font-weight="600" class="tx">Developer Arsenal</text>
-  <text x="22" y="218" font-size="12" class="mu">Swift, SwiftUI, Xcode, Git…</text>
+  <text x="22" y="218" font-size="12" class="mu">Swift, SwiftUI, UIKit…</text>
   <line x1="22" y1="232" x2="228" y2="232" class="line" stroke-width="1"/>
 
   <text x="22" y="256" font-size="14" font-weight="600" class="tx">Say hi</text>
@@ -63,31 +63,35 @@
 
   <text x="280" y="196" font-size="18" font-weight="700" class="tx">About Me</text>
   <text font-size="14" class="tx">
-    <tspan x="280" y="224">I'm Yashraj Jadhav, currently in my pre-final year pursuing a bachelor's in</tspan>
-    <tspan x="280" y="246">Computer Science. A rookie open-source enthusiast looking to add value to</tspan>
-    <tspan x="280" y="268">projects around the world, learning by doing first-hand.</tspan>
+    <tspan x="280" y="224">I'm Yashraj Jadhav, an iOS Engineer who enjoys building clean, fast</tspan>
+    <tspan x="280" y="246">native apps with Swift and SwiftUI.</tspan>
   </text>
 
   <text font-size="14" class="tx">
-    <tspan x="280" y="302">–  Focusing on iOS development with SwiftUI, and getting into DevOps</tspan>
-    <tspan x="280" y="326">–  Open to collaborating on native iOS and open-source projects</tspan>
+    <tspan x="280" y="280">–  Building native iOS apps with Swift, SwiftUI and UIKit</tspan>
+    <tspan x="280" y="304">–  Open to collaborating on iOS projects</tspan>
   </text>
 
-  <text x="280" y="372" font-size="18" font-weight="700" class="tx">Developer Arsenal</text>
+  <text x="280" y="350" font-size="18" font-weight="700" class="tx">Developer Arsenal</text>
 
   <g font-size="14" class="tx">
     <g id="chk">
-      <circle cx="289" cy="398" r="9" class="acc"/>
-      <path d="M284.5 398.2 L287.8 401.5 L293.6 394.8" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="289" cy="376" r="9" class="acc"/>
+      <path d="M284.5 376.2 L287.8 379.5 L293.6 372.8" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <text x="308" y="403">Swift</text>
-    <use href="#chk" y="30"/><text x="308" y="433">SwiftUI</text>
-    <use href="#chk" y="60"/><text x="308" y="463">Xcode</text>
-    <use href="#chk" y="90"/><text x="308" y="493">Git</text>
+    <text x="308" y="381">Swift</text>
+    <use href="#chk" y="30"/><text x="308" y="411">SwiftUI</text>
+    <use href="#chk" y="60"/><text x="308" y="441">UIKit</text>
+    <use href="#chk" y="90"/><text x="308" y="471">Combine</text>
 
-    <use href="#chk" x="200"/><text x="508" y="403">C</text>
-    <use href="#chk" x="200" y="30"/><text x="508" y="433">C++</text>
-    <use href="#chk" x="200" y="60"/><text x="508" y="463">Java</text>
-    <use href="#chk" x="200" y="90"/><text x="508" y="493">Python</text>
+    <use href="#chk" x="200"/><text x="508" y="381">Swift Concurrency</text>
+    <use href="#chk" x="200" y="30"/><text x="508" y="411">Core Data</text>
+    <use href="#chk" x="200" y="60"/><text x="508" y="441">Xcode</text>
+    <use href="#chk" x="200" y="90"/><text x="508" y="471">Git</text>
   </g>
+
+  <text x="280" y="522" font-size="18" font-weight="700" class="tx">Say hi</text>
+  <text x="280" y="552" font-size="14" class="tx">
+    <tspan class="acc" text-decoration="underline">Twitter</tspan><tspan class="mu">  @Yashrajj_     ·     </tspan><tspan class="acc" text-decoration="underline">LinkedIn</tspan><tspan class="mu">  yashrajjadhav80</tspan>
+  </text>
 </svg>
