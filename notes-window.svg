@@ -50,10 +50,10 @@
   <rect x="12" y="144" width="206" height="34" rx="8" class="hl"/>
   <use href="#folder" x="23" y="153" class="fo"/>
   <text x="52" y="166" font-size="14" font-weight="600" class="tx">All iCloud</text>
-  <text x="208" y="166" font-size="13" text-anchor="end" class="mu">2</text>
+  <text x="208" y="166" font-size="13" text-anchor="end" class="mu">3</text>
   <use href="#folder" x="23" y="191" class="fo"/>
   <text x="52" y="204" font-size="14" class="tx">Notes</text>
-  <text x="208" y="204" font-size="13" text-anchor="end" class="mu">2</text>
+  <text x="208" y="204" font-size="13" text-anchor="end" class="mu">3</text>
   <use href="#folder" x="23" y="227" class="fo"/>
   <text x="52" y="240" font-size="14" class="tx">iOS Projects</text>
   <text x="208" y="240" font-size="13" text-anchor="end" class="mu">0</text>
@@ -61,7 +61,7 @@
 
   <!-- ===== note list ===== -->
   <text x="250" y="34" font-size="15" font-weight="700" class="tx">All iCloud</text>
-  <text x="250" y="52" font-size="12" class="mu">2 notes</text>
+  <text x="250" y="52" font-size="12" class="mu">3 notes</text>
   <circle cx="440" cy="36" r="17" class="btn"/>
   <g class="acc"><circle cx="433" cy="36" r="1.7" style="fill:var(--mu)"/><circle cx="440" cy="36" r="1.7" style="fill:var(--mu)"/><circle cx="447" cy="36" r="1.7" style="fill:var(--mu)"/></g>
 
@@ -79,6 +79,12 @@
   <text x="258" y="264" font-size="12"><tspan font-weight="600" class="tx">Today</tspan><tspan class="mu" dx="8">Swift, SwiftUI, UIKit…</tspan></text>
   <use href="#mini" x="258" y="277" class="fm"/>
   <text x="276" y="286" font-size="12" class="mu">Notes</text>
+  <line x1="258" y1="304" x2="458" y2="304" class="ln"/>
+
+  <text x="258" y="332" font-size="14" font-weight="700" class="tx">Say hi</text>
+  <text x="258" y="352" font-size="12"><tspan font-weight="600" class="tx">Today</tspan><tspan class="mu" dx="8">X · LinkedIn · GitHub</tspan></text>
+  <use href="#mini" x="258" y="365" class="fm"/>
+  <text x="276" y="374" font-size="12" class="mu">Notes</text>
 
   <!-- ===== editor toolbar ===== -->
   <circle cx="500" cy="36" r="18" class="btn"/>
