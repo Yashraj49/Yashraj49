@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="516" viewBox="0 0 1000 516" role="img" aria-labelledby="t d">
   <title id="t">Yashraj Jadhav — profile note</title>
-  <desc id="d">A window styled like the macOS Notes app. Note: Hey there! Welcome to Yashraj Jadhav's profile. About Me: I'm Yashraj Jadhav, an iOS Engineer who enjoys building clean, fast native apps with Swift and SwiftUI. Developer Arsenal: Swift, SwiftUI, UIKit, Combine, Swift Concurrency, Core Data, Xcode, Git.</desc>
+  <desc id="d">A window styled like the macOS Notes app. Note: Hey there! Welcome to Yashraj Jadhav's profile. About Me: I'm Yashraj Jadhav, an iOS Engineer who enjoys building clean, fast native apps with Swift and SwiftUI. Developer Arsenal: Swift, SwiftUI, UIKit, Combine, Swift Concurrency, Foundation Models, Xcode, Git.</desc>
   <style>
     :root { --win:#FFFFFF; --side:#EFEFED; --list:#F7F7F5; --line:#E1E1DE; --text:#1D1D1F; --mu:#86868B; --hl:#E2E2DF; --acc:#D9A300; --btn:#E6E6E3; }
     @media (prefers-color-scheme: dark) {
@@ -128,7 +128,7 @@
     <use href="#chk" x="519" y="440"/><text x="538" y="445">UIKit</text>
     <use href="#chk" x="519" y="470"/><text x="538" y="475">Combine</text>
     <use href="#chk" x="719" y="380"/><text x="738" y="385">Swift Concurrency</text>
-    <use href="#chk" x="719" y="410"/><text x="738" y="415">Core Data</text>
+    <use href="#chk" x="719" y="410"/><text x="738" y="415">Foundation Models</text>
     <use href="#chk" x="719" y="440"/><text x="738" y="445">Xcode</text>
     <use href="#chk" x="719" y="470"/><text x="738" y="475">Git</text>
   </g>
