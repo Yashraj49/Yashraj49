@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="48" viewBox="0 0 176 48" role="img" aria-label="Follow on X">
+  <style>
+    :root { --bg:#EFEFED; --line:#E1E1DE; --text:#1D1D1F; --ico:#1D1D1F; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#2A2A2A; --line:#3A3A3C; --text:#F2F2F2; --ico:#F2F2F2; } }
+    text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="175" height="47" rx="23.5" style="fill:var(--bg);stroke:var(--line)"/>
+  <path transform="translate(20 12) scale(1)" style="fill:var(--ico)" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+  <text x="54" y="29.5" font-size="15" font-weight="600" style="fill:var(--text)">Follow on X</text>
+</svg>
